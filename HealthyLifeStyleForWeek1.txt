@@ -1,0 +1,27 @@
+Sports:
+Abs
+Upper Body
+Dance
+Rest Day
+Legs
+Cardio
+Yoga
+
+Food Plans:
+Mediterranean Diet
+Vegan Diet
+DASH Diet
+Flexitarian Diet
+Whole30 Diet
+Intermittent Fasting
+Low-Carb Diet
+
+Activities:
+Gardening
+Journaling
+Playing Music
+Puzzles
+Writing
+Going to the cinema
+Dancing
+
